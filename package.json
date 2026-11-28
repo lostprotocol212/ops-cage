@@ -1,0 +1,14 @@
+{
+  "name": "ops-cage",
+  "version": "1.0.0",
+  "description": "Zero-dependency secret-redacting shell guardrail and MCP config security scanner (CLI + --mcp + SKILL.md)",
+  "type": "module",
+  "bin": {
+    "ops-cage": "./bin/ops-cage.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "repository": "github:lostprotocol212/ops-cage"
+}
