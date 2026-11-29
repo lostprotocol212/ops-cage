@@ -1,0 +1,28 @@
+name: 'ops-cage MCP & Secret Security Scan'
+description: 'Zero-dependency scan of MCP configs, Cursor/Claude definitions, and .env files with SARIF 2.1.0 upload support'
+author: 'Servers Are Up LLC'
+inputs:
+  path:
+    description: 'File or directory path to audit'
+    required: false
+    default: '.'
+  fail-on:
+    description: 'Failure threshold (critical, high, medium, none)'
+    required: false
+    default: 'none'
+  sarif-output:
+    description: 'Optional SARIF 2.1.0 output file path'
+    required: false
+    default: 'ops-cage.sarif'
+runs:
+  using: 'composite'
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+    - shell: bash
+      run: |
+        node "${{ github.action_path }}/bin/ops-cage.mjs" scan "${{ inputs.path }}" --sarif --fail-on "${{ inputs.fail-on }}" > "${{ inputs.sarif-output }}"
+branding:
+  icon: 'shield'
+  color: 'green'

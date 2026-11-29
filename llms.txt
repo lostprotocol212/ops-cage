@@ -1,0 +1,6 @@
+# ops-cage v1.2.0
+
+Zero-dependency secret redactor, shell guardrail, stdio MCP firewall proxy, and SARIF 2.1.0 MCP config security scanner.
+- CLI: ops-cage scan [dir|file] --sarif | redact | guard | exec | proxy -- <cmd> | completion <shell>
+- MCP: ops-cage --mcp (tools: redact_secrets, guard_command, scan_mcp_config)
+- Docs & hosted scanner: https://serversareup.com/tools/mcp-security-scanner

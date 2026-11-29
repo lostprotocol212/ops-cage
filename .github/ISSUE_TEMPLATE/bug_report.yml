@@ -1,0 +1,26 @@
+name: Bug Report
+description: Report a defect, crash, false positive, or compatibility bug in ops-cage
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Concise summary of the unexpected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce (exact command & redacted input)
+      render: bash
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Runtime environment
+      placeholder: "e.g. Ubuntu 24.04 / Windows 11, Node v22.14.0"
+    validations:
+      required: true

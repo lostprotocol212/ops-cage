@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lostprotocol212/ops-cage",
+  "title": "ops-cage MCP Guardrail & Scanner",
+  "description": "Local zero-dependency MCP server exposing secret redaction, destructive shell guardrails, and mcp.json security auditing.",
+  "version": "1.2.0",
+  "websiteUrl": "https://serversareup.com/tools/mcp-security-scanner",
+  "repository": {
+    "url": "https://github.com/lostprotocol212/ops-cage",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ops-cage",
+      "version": "1.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "--mcp",
+          "description": "Run ops-cage as stdio MCP server"
+        }
+      ]
+    }
+  ]
+}

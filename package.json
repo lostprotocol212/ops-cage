@@ -1,12 +1,30 @@
 {
   "name": "ops-cage",
-  "version": "1.1.0",
-  "description": "Zero-dependency secret-redacting shell guardrail, stdio MCP firewall proxy, and mcp.json security scanner (CLI + --mcp + SKILL.md)",
+  "version": "1.2.0",
+  "description": "Zero-dependency secret redactor, destructive shell guardrail, stdio MCP firewall proxy, and SARIF 2.1.0 mcp.json security scanner",
   "type": "module",
   "main": "./src/index.mjs",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./package.json": "./package.json"
+  },
   "bin": {
     "ops-cage": "./bin/ops-cage.mjs"
   },
+  "files": [
+    "bin",
+    "src",
+    "types",
+    "skills",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
   "scripts": {
     "test": "node --test"
   },
@@ -16,14 +34,17 @@
   "keywords": [
     "mcp",
     "security",
+    "sarif",
     "secret-redaction",
     "guardrail",
     "ai-agents",
     "prompt-injection",
     "proxy",
+    "github-action",
     "devops"
   ],
   "license": "MIT",
   "repository": "github:lostprotocol212/ops-cage",
-  "homepage": "https://serversareup.com/tools/mcp-security-scanner"
+  "homepage": "https://serversareup.com/tools/mcp-security-scanner",
+  "mcpName": "io.github.lostprotocol212/ops-cage"
 }

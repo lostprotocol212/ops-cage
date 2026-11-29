@@ -1,0 +1,17 @@
+name: Feature Request
+description: Propose a new capability or enhancement for ops-cage
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed CLI flag, API, or MCP tool shape
+    validations:
+      required: true
