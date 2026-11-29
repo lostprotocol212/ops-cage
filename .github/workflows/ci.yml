@@ -34,4 +34,4 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: npm test
       - run: npm pack --dry-run
-      - run: node bin/ops-cage.mjs scan . --sarif > /dev/null
+      - run: node bin/ops-cage.mjs scan . --sarif
